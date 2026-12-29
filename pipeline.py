@@ -17,7 +17,9 @@ DB_PATH = Path("data/weather.duckdb")
 CSV_PATH = Path("export/daily_weather.csv")
 URL = "https://api.open-meteo.com/v1/forecast"
 
-logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", force=True)
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", 
+                     handlers=[logging.FileHandler("pipeline.log"), logging.StreamHandler()],
+    force=True,)
 
 
 def extract(city, lat, lon):
