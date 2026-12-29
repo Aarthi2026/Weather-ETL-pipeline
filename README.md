@@ -1,4 +1,4 @@
-    # Weather ETL Pipeline
+# Weather ETL Pipeline
 
 ![CI](https://github.com/Aarthi2026/Weather-ETL-pipeline/actions/workflows/ci.yml/badge.svg)
 
