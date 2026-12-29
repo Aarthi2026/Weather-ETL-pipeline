@@ -16,13 +16,13 @@ It runs automatically every day and is tested on every push.
 
 
 
-\## Dashboard
+1. Dashboard
 
 !\[Dashboard](Screenshot (1).png)
 
 
 
-\## Architecture
+ 2. Architecture
 
 ```
 
@@ -36,7 +36,7 @@ Open-Meteo API -> extract -> transform (pandas) -> load (DuckDB) -> CSV export -
 
 
 
-\## Tech stack
+ 3. Tech stack
 
 | Layer | Tool |
 
@@ -60,7 +60,7 @@ Open-Meteo API -> extract -> transform (pandas) -> load (DuckDB) -> CSV export -
 
 
 
-\## Data
+ 4. Data
 
 Cities: Delhi, Mumbai, Bengaluru, Kolkata, Hyderabad, Chennai. One row per city per day.
 
@@ -82,7 +82,7 @@ Cities: Delhi, Mumbai, Bengaluru, Kolkata, Hyderabad, Chennai. One row per city 
 
 
 
-\## Design decisions
+5. Design decisions
 
 \- \*\*Idempotent loads:\*\* `PRIMARY KEY (city, date)` with `INSERT OR REPLACE`, so rerunning never creates duplicates.
 
@@ -96,7 +96,7 @@ Cities: Delhi, Mumbai, Bengaluru, Kolkata, Hyderabad, Chennai. One row per city 
 
 
 
-\## Run it
+6. Run it
 
 ```
 
@@ -116,7 +116,7 @@ Output: `data/weather.duckdb` and `export/daily\_weather.csv`. In Power BI, load
 
 
 
-\## Project structure
+7. Project structure
 
 ```
 
@@ -136,7 +136,7 @@ Screenshot (1).png         dashboard screenshot
 
 
 
-\## Possible improvements
+8. Possible improvements
 
 \- Add data-quality checks (value ranges) before loading
 
