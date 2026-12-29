@@ -18,7 +18,7 @@ It runs automatically every day and is tested on every push.
 
 1. Dashboard
 
-!\[Dashboard](Screenshot (1).png)
+(Screenshot (1).png)
 
 
 
@@ -28,9 +28,7 @@ It runs automatically every day and is tested on every push.
 
 Open-Meteo API -> extract -> transform (pandas) -> load (DuckDB) -> CSV export -> Power BI
 
-&#x20;                                 ^
-
-&#x20;             Windows Task Scheduler (daily)      GitHub Actions (tests on push)
+        ->Windows Task Scheduler (daily) -> GitHub Actions (tests on push)
 
 ```
 
